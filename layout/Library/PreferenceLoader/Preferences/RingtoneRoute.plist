@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>entry</key>
+    <dict>
+        <key>cell</key>
+        <string>PSLinkCell</string>
+        <key>label</key>
+        <string>RingtoneRoute</string>
+    </dict>
+    <key>title</key>
+    <string>RingtoneRoute</string>
+    <key>items</key>
+    <array>
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>General</string>
+            <key>footerText</key>
+            <string>Changes apply live. Reopen an app if its audio session is already active.</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>default</key>
+            <true/>
+            <key>defaults</key>
+            <string>com.perseverance.ringtoneroute</string>
+            <key>key</key>
+            <string>enabled</string>
+            <key>label</key>
+            <string>Enable RingtoneRoute</string>
+            <key>PostNotification</key>
+            <string>com.perseverance.ringtoneroute/ReloadPrefs</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>default</key>
+            <true/>
+            <key>defaults</key>
+            <string>com.perseverance.ringtoneroute</string>
+            <key>key</key>
+            <string>wirelessBypass</string>
+            <key>label</key>
+            <string>Allow Bluetooth &amp; AirPlay</string>
+            <key>PostNotification</key>
+            <string>com.perseverance.ringtoneroute/ReloadPrefs</string>
+        </dict>
+
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>Audio Routing</string>
+            <key>footerText</key>
+            <string>Controls how Music, games, and system apps force audio to the built-in speaker.</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>default</key>
+            <true/>
+            <key>defaults</key>
+            <string>com.perseverance.ringtoneroute</string>
+            <key>key</key>
+            <string>routeAppAudio</string>
+            <key>label</key>
+            <string>Route App &amp; Media Audio</string>
+            <key>PostNotification</key>
+            <string>com.perseverance.ringtoneroute/ReloadPrefs</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>default</key>
+            <true/>
+            <key>defaults</key>
+            <string>com.perseverance.ringtoneroute</string>
+            <key>key</key>
+            <string>useSystemController</string>
+            <key>label</key>
+            <string>AVSystemController Fallback</string>
+            <key>PostNotification</key>
+            <string>com.perseverance.ringtoneroute/ReloadPrefs</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>default</key>
+            <true/>
+            <key>defaults</key>
+            <string>com.perseverance.ringtoneroute</string>
+            <key>key</key>
+            <string>useRingtoneFallback</string>
+            <key>label</key>
+            <string>Ringtone Category Fallback</string>
+            <key>PostNotification</key>
+            <string>com.perseverance.ringtoneroute/ReloadPrefs</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>default</key>
+            <true/>
+            <key>defaults</key>
+            <string>com.perseverance.ringtoneroute</string>
+            <key>key</key>
+            <string>mixWithOthers</string>
+            <key>label</key>
+            <string>Mix UI Sounds With Music</string>
+            <key>PostNotification</key>
+            <string>com.perseverance.ringtoneroute/ReloadPrefs</string>
+        </dict>
+
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>System UI Sounds</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>default</key>
+            <true/>
+            <key>defaults</key>
+            <string>com.perseverance.ringtoneroute</string>
+            <key>key</key>
+            <string>enableKeyboardClicks</string>
+            <key>label</key>
+            <string>Keyboard Clicks on Speaker</string>
+            <key>PostNotification</key>
+            <string>com.perseverance.ringtoneroute/ReloadPrefs</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>default</key>
+            <true/>
+            <key>defaults</key>
+            <string>com.perseverance.ringtoneroute</string>
+            <key>key</key>
+            <string>enableLockSound</string>
+            <key>label</key>
+            <string>Lock Sound on Speaker</string>
+            <key>PostNotification</key>
+            <string>com.perseverance.ringtoneroute/ReloadPrefs</string>
+        </dict>
+
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>Keyboard Click Volume</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSliderCell</string>
+            <key>default</key>
+            <real>0.40</real>
+            <key>defaults</key>
+            <string>com.perseverance.ringtoneroute</string>
+            <key>key</key>
+            <string>keyboardVolume</string>
+            <key>min</key>
+            <real>0.0</real>
+            <key>max</key>
+            <real>1.0</real>
+            <key>showValue</key>
+            <true/>
+            <key>isContinuous</key>
+            <false/>
+            <key>PostNotification</key>
+            <string>com.perseverance.ringtoneroute/ReloadPrefs</string>
+        </dict>
+
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>Lock Sound Volume</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSliderCell</string>
+            <key>default</key>
+            <real>0.75</real>
+            <key>defaults</key>
+            <string>com.perseverance.ringtoneroute</string>
+            <key>key</key>
+            <string>lockVolume</string>
+            <key>min</key>
+            <real>0.0</real>
+            <key>max</key>
+            <real>1.0</real>
+            <key>showValue</key>
+            <true/>
+            <key>isContinuous</key>
+            <false/>
+            <key>PostNotification</key>
+            <string>com.perseverance.ringtoneroute/ReloadPrefs</string>
+        </dict>
+
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>Diagnostics</string>
+            <key>footerText</key>
+            <string>Keep Debug Logging off for best performance. Turn on only when inspecting logs in macOS Console.app.</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>default</key>
+            <false/>
+            <key>defaults</key>
+            <string>com.perseverance.ringtoneroute</string>
+            <key>key</key>
+            <string>enableLogging</string>
+            <key>label</key>
+            <string>Debug Logging (NSLog)</string>
+            <key>PostNotification</key>
+            <string>com.perseverance.ringtoneroute/ReloadPrefs</string>
+        </dict>
+    </array>
+</dict>
+</plist>

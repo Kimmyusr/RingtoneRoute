@@ -1,9 +1,10 @@
 Package: com.perseverance.ringtoneroute
 Name: RingtoneRoute
 Depends: mobilesubstrate (>= 0.9.5000)
-Version: 0.2.0
+Recommends: preferenceloader
+Version: 0.4.1
 Architecture: iphoneos-arm
-Description: Routes Music, keyboard clicks, and lock sound to the iOS 12 built-in speaker when a headphone jack is stuck active.
+Description: Forces Apple Music, keyboard clicks, and lock sound to the built-in speaker on iOS 12 with a Settings UI and anti-desync routing.
 Maintainer: perseverance
 Author: perseverance
 Section: Tweaks
